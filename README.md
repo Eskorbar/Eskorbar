@@ -1,2 +1,2 @@
-# Eskoorbar
+# Eskorbar
 My personal repository
